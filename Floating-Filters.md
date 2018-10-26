@@ -1,3 +1,4 @@
+### JamFloatingFilters
 __Selector:__ jam-floating-filters
 
 ##### Properties
