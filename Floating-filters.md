@@ -13,7 +13,7 @@ The `jam-filter-header` and `jam-filter-content` classes that have the `ng-conta
 
 #### Simple floating filters
 
-```
+```html
 <jam-floating-filter [hasAdvancedFilters]="false">
     <ng-container class="jam-filter-header">
         your code...
@@ -23,7 +23,7 @@ The `jam-filter-header` and `jam-filter-content` classes that have the `ng-conta
 
 #### Complete floating filters
 
-```
+```html
 <jam-floating-filter>
     <ng-container class="jam-filter-header">
         your code...
@@ -33,3 +33,15 @@ The `jam-filter-header` and `jam-filter-content` classes that have the `ng-conta
     </ng-container>
 </jam-floating-filter>
 ```
+
+### JamAvoidDisabledStyle
+
+```html
+<mat-expansion-panel-header jamAvoidDisabledStyle>
+    your code...
+</mat-expansion-panel-header>
+```
+
+This directive allows disabling a `matExpansionPanel` to continue using the contents of the `matExpansionPanelHeader` in a normal way. This is essential for example so that a `matExpansionPanel` remains completely closed, and buttons can be used in the `matExpansionPanelHeader` without these appearing disabled.
+
+__JamFloatingFilters__ makes special use of this advantage if `[hasAdvancedFilters]="false"`
