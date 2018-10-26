@@ -36,12 +36,12 @@ The `jam-filter-header` and `jam-filter-content` classes that have the `ng-conta
 
 ### JamAvoidDisabledStyle
 
+This directive allows disabling a `matExpansionPanel` to continue using the contents of the `matExpansionPanelHeader` in a normal way. This is essential for example so that a `matExpansionPanel` remains completely closed, and buttons can be used in the `matExpansionPanelHeader` without these appearing disabled.
+
 ```html
 <mat-expansion-panel-header jamAvoidDisabledStyle>
     your code...
 </mat-expansion-panel-header>
 ```
-
-This directive allows disabling a `matExpansionPanel` to continue using the contents of the `matExpansionPanelHeader` in a normal way. This is essential for example so that a `matExpansionPanel` remains completely closed, and buttons can be used in the `matExpansionPanelHeader` without these appearing disabled.
 
 __JamFloatingFilters__ makes special use of this advantage if `[hasAdvancedFilters]="false"`
