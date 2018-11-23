@@ -12,7 +12,7 @@ __Selector:__ jam-search-input
 
 ```html
 <jam-search-input
-    text="filter_search"
+    [(text)]="filter_search"
 ></jam-search-input>
 ```
 
