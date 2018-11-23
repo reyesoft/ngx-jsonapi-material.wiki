@@ -24,5 +24,9 @@ __Selector:__ jam-search-input
 
 ### FilterPipe
 ```typescript
-this.book.data = this.filterPipe.transform(this.books.data, filter_search);
+public filter_search: string: '';
+
+public constructor(private filterPipe: FilterPipe) {
+    this.book.data = filterPipe.transform(this.books.data, filter_search);
+}
 ```
