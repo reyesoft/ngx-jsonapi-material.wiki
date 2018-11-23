@@ -24,6 +24,10 @@ __Selector:__ jam-search-input
 
 ### FilterPipe
 ```typescript
+import { FilterPipe } from 'ngx-jsonapi-material';
+```
+
+```typescript
 public filter_search: string: '';
 
 public constructor(private filterPipe: FilterPipe) {
