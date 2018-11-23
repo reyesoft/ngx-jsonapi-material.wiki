@@ -22,7 +22,7 @@ __Selector:__ jam-search-input
 </table>
 ```
 
-#### FilterPipe
+### FilterPipe
 ```typescript
 this.book.data = this.filterPipe.transform(this.books.data, filter_search);
 ```
