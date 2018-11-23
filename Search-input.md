@@ -6,7 +6,7 @@ __Selector:__ jam-search-input
 | Name    	                    | Value type            | Required|  Description |
 |:----------                        |:-----------           |:--------|:-------------|
 | `@Input()` text                   |`string`               |`true`   |              |
-| `@Input()` textChange    	    |`EventEmitter<string>` |`false`  |              |
+| `@Output()` textChange    	    |`EventEmitter<string>` |`false`  |              |
 
 #### Simple search input
 
