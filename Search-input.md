@@ -24,5 +24,5 @@ __Selector:__ jam-search-input
 
 #### FilterPipe
 ```typescript
-this.filterPipe.transform(books.data, filter_search);
+this.book.data = this.filterPipe.transform(this.books.data, filter_search);
 ```
