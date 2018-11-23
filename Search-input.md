@@ -14,9 +14,7 @@ __Selector:__ jam-search-input
 <jam-search-input
     [(text)]="filter_search"
 ></jam-search-input>
-```
 
-```html
 <table *ngFor="let book of books.data | filter: filter_search">
     <!-- code... -->
 </table>
