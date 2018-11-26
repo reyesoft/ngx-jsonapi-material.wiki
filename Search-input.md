@@ -1,4 +1,7 @@
 ### JamSearchInput
+```typescript
+import { JamSearchInputModule } from 'ngx-jsonapi-material';
+```
 __Selector:__ jam-search-input
 
 ##### Properties
