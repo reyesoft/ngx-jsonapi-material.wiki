@@ -9,7 +9,15 @@ __Selector:__ jam-top-warning
 
 | Name    	                    | Value type            | Required|  Description |
 |:----------                        |:-----------           |:--------|:-------------|
-| `@Input()` status                 |`'opened' \| 'closed'`  |`false`  |              |
+| `@Input()` opened                 |`boolean`  |`false`  |              |
+
+#### Single top warning
+```html
+<jam-single-warning
+    message="This is a test message"
+    link="https://multinexo.com"
+></jam-single-warning>
+```
 
 #### Top warning
 
@@ -23,7 +31,8 @@ public example_warning: IWarning;
 public constructor(private topWarningService: TopWarningService) {
     this.example_warning = {
         attributes: {
-            message: 'This is a test message'
+            message: 'This is a test message',
+            link: 'https://multinexo.com'
         },
         id: 'test_message'
     };
