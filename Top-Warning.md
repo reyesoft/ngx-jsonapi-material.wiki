@@ -5,7 +5,6 @@ __Selector:__ jam-top-warning
 
 | Name    	                    | Value type            | Required|  Description |
 |:----------                        |:-----------           |:--------|:-------------|
-| `@Input()` text                   |`string`               |`true`   |              |
-| `@Output()` textChange    	    |`EventEmitter<string>` |`false`  |              |
+| `@Input()` status                 |`string`               |`false`  |              |
 
-#### Simple search input
+#### Simple top warning
