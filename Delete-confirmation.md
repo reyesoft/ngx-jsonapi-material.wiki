@@ -20,7 +20,7 @@ __Selector:__ jam-delete-confirmation
 | `@Input()` accept                 |`string`               |`false`  |              |
 | `@Output()` deleteFc              |`EventEmitter()`       |`true`   |              |
 
-#### Delete confirmation
+#### Basic delete confirmation
 ```html
 <jam-delete-confirmation
     (deleteFc)="delete(item)"
