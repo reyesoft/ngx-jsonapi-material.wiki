@@ -1,4 +1,7 @@
 ### JamSelect
+```typescript
+import { JamSelectModule } from 'ngx-jsonapi-material';
+```
 __Selector:__ jam-select
 
 ##### Properties
