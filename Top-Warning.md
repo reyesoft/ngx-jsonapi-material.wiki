@@ -15,9 +15,9 @@ __Selector:__ jam-top-warning
 
 ```typescript
 import { TopWarningService, IWarning } from 'ngx-jsonapi-material';
-```
-
-```typescript
+.
+.
+.
 public example_warning: IWarning;
 
 public constructor(private topWarningService: TopWarningService) {
