@@ -1,4 +1,7 @@
 ### JamFloatingFilters
+```typescript
+import { JamFloatingFiltersModule } from 'ngx-jsonapi-material';
+```
 __Selector:__ jam-floating-filters
 
 ##### Properties
