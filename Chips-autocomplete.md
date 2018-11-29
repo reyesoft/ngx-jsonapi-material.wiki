@@ -23,7 +23,7 @@ __Selector:__ jam-chips-autocomplete
 ```html
 <jam-chips-autocomplete
     matLabel="Search and add a book"
-    placeholder="A Clash of Kings, A Storm of Swords, A Feast for Crows, A Dance with Dragons"
+    placeholder="A Storm of Swords, A Feast for Crows, A Dance with Dragons"
     appearance="outline"
     relationAlias="books"
     [attributesDisplay]="['title', 'date_published', 'isbn']"
