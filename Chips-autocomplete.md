@@ -6,18 +6,28 @@ __Selector:__ jam-chips-autocomplete
 
 ##### Properties
 
-| Name    	                    | Value type         | Required|  Description |
-|:----------                        |:-----------        |:--------|:-------------|
-| `@Input()` multiple               |`boolean`           |`false`    |              |
-| `@Input()` parentId    	    |`string`            |`false`    |              |
-| `@Input()` toRelate   	    |`Resource`          |`true`     |              |
-| `@Input()` placeholder            |`string`            |`false`    |              |
-| `@Input()` displayAttribute       |`string`            |`true`     |              |
-| `@Input()` collection             |`DocumentCollection`|`true`     |              |
-| `@Input()` removeRelationships    |`boolean`           |`false`    |              |
-| `@Input()` disabled               |`boolean`           |`false`    |              |
-| `@Input()` limit                  |`number`            |`false`    |              |
-| `@Output()` toRelateChange        |`EventEmitter<Resource>`|`false`    |              |
+| Name    	                    | Value type           | Required|  Description |
+|:----------                        |:-----------          |:--------|:-------------|
+| `@Input()` placeholder            |`string`              |`false`  |              |
+| `@Input()` resource    	    |`Resource`            |`true`   |              |
+| `@Input()` remoteFilter   	    |`Params`              |`false`  |              |
+| `@Input()` service                |`Service<Resource>`   |`true`   |              |
+| `@Input()` attributesDisplay      |`Array<string>`       |`true`   |              |
+| `@Input()` relationAlias          |`string`              |`true`   |              |
+| `@Input()` appearance             |`'standard' \| 'outline' \| 'legacy' \| 'fill'` |`false`    |              |
+| `@Input()` matLabel               |`string`            |`false`    |              |
 
 
-#### Simple select
+#### Chips autocomplete
+
+```html
+<jam-chips-autocomplete
+    matLabel="Search and add a book"
+    placeholder="A Game of Thrones, A Clash of Kings, A Storm of Swords, A Feast for Crows, A Dance with Dragons"
+    appearance="outline"
+    relationAlias="books"
+    [attributesDisplay]="['title', 'date_published', 'isbn']"
+    [resource]="author"
+    [service]="booksService"
+></jam-chips-autocomplete>
+```
