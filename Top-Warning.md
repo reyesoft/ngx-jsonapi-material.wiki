@@ -1,6 +1,6 @@
 ### JamTopWarning
 ```typescript
-import { TopWarningModule } from 'ngx-jsonapi-material';
+import { JamTopWarningModule } from 'ngx-jsonapi-material';
 ```
 
 __Selector:__ jam-top-warning
