@@ -1,4 +1,4 @@
-### JamTopWarning
+### JamDeleteConfirmation
 ```typescript
 import { JamDeleteConfirmationModule } from 'ngx-jsonapi-material';
 ```
