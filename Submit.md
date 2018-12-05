@@ -21,7 +21,7 @@ __Selector:__ jam-submit
 ```html
 <jam-submit
     (cancelFc)="cancel()"
-    (saveFc)="accept()"
+    (saveFc)="save()"
     [resource]="book"
 ></jam-submit>
 ```
