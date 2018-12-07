@@ -12,6 +12,17 @@ __Selector:__ jam-menu
 | `@Input()` options                |`Array<Option>`        |`true`   |              |
 | `@Input()` selected               |`EventEmitter<string>` |`true`   |              |
 
+##### Properties buttons
+```typescript
+public id = 'string';
+public attributes: {
+    label: string,
+    icon?: string,
+    class?: string
+}
+```
+
+
 #### Example menu
 ```typescript
 import { Button, Option } from "ngx-jsonapi-material";
