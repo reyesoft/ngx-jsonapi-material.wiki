@@ -22,6 +22,6 @@ __Selector:__ jam-submit
 <jam-submit
     (cancel)="cancel()"
     (accept)="save()"
-    [loaded]="book.is_loading"
+    [loaded]="book.is_saving"
 ></jam-submit>
 ```
