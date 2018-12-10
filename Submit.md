@@ -20,8 +20,8 @@ __Selector:__ jam-submit
 
 ```html
 <jam-submit
-    (cancelFc)="cancel()"
-    (saveFc)="save()"
-    [resource]="book"
+    (cancel)="cancel()"
+    (accept)="save()"
+    [loaded]="book.is_loading"
 ></jam-submit>
 ```
