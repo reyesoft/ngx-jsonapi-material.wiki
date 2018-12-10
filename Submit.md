@@ -12,9 +12,9 @@ __Selector:__ jam-submit
 | `@Input()` disabled               |`boolean`              |`false`  |              |
 | `@Input()` noCancel               |`boolean`              |`false`  |              |
 | `@Input()` submitLabel            |`string`               |`false`  |              | 
-| `@Input()` resource               |`Resource`             |`false`  |              |
-| `@Output()` saveFc                |`EventEmitter<any>`    |`true`   |              |
-| `@Output()` cancelFc              |`EventEmitter<any>`    |`false`  |              |
+| `@Input()` loaded                 |`boolean`              |`false`  |              |
+| `@Output()` accept                |`EventEmitter<any>`    |`true`   |              |
+| `@Output()` cancel                |`EventEmitter<any>`    |`false`  |              |
 
 #### Simple submit
 
