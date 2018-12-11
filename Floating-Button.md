@@ -12,7 +12,7 @@ __Selector:__ jam-floating-button
 | `@Input()` tooltip    	    |`string`                   |`true`   |              |
 | `@Input()` target      	    |`_blank  \| _self(default)`|`false`  |              |
 | `@Input()` rsRouterLink           |`Array<string>`            |`false`  | Not required only if binding is used (click) on jam-floating-button              |
-| `@Input()` rsQueryParams          |`{ [key: string]: any }`   |`false`  | Not required only if binding is used (click) on jam-floating-button            |
+| `@Input()` rsQueryParams          |`Param`                    |`false`  | Not required only if binding is used (click) on jam-floating-button            |
 
 
 
