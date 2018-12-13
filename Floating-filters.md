@@ -14,6 +14,8 @@ __Selector:__ jam-floating-filters
 
 The `jam-filter-header` and `jam-filter-content` classes that have the `ng-container` tags are mandatory, but you don't need to define them in your css. These are so that the `jamFloatingFilter` component can correctly locate the header and the content of the filters.
 
+__JamFloatingFilters__ makes special use of this advantage if `[hasAdvancedFilters]="false"`
+
 #### Simple floating filters
 
 ```html
@@ -46,5 +48,3 @@ This directive allows disabling a `matExpansionPanel` to continue using the cont
     your code...
 </mat-expansion-panel-header>
 ```
-
-__JamFloatingFilters__ makes special use of this advantage if `[hasAdvancedFilters]="false"`
