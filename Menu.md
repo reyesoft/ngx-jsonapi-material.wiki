@@ -13,7 +13,7 @@ __Selector:__ jam-menu
 | `@Input()` source_data            |`Array<Resource>`      |`true`   |              |
 | `@Output()` selected              |`EventEmitter<Object>` |`true`   |              |
 
-##### Properties buttons
+##### Button properties
 ```typescript
 public id = 'string';
 public attributes: {
@@ -37,6 +37,14 @@ public enable(): Button
 public disable(): Button
 ```
 
+##### Section properties
+```typescript
+public id = 'string';
+public data = Array<Button>
+public findButton: (arg: string) => Button
+public show(): Section
+public hide(): Section
+```
 
 #### Example menu
 ```typescript
