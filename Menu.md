@@ -9,8 +9,9 @@ __Selector:__ jam-menu
 
 | Name    	                    | Value type            | Required|  Description |
 |:----------                        |:-----------           |:--------|:-------------|
-| `@Input()` options                |`Array<Option>`        |`true`   |              |
-| `@Input()` selected               |`EventEmitter<string>` |`true`   |              |
+| `@Input()` menu                   |`Menu`                 |`true`   |              |
+| `@Input()` source_data            |`Array<Resource>`      |`true`   |              |
+| `@Output()` selected              |`EventEmitter<Object>` |`true`   |              |
 
 ##### Properties buttons
 ```typescript
@@ -25,54 +26,49 @@ public attributes: {
 
 #### Example menu
 ```typescript
-import { Button, Option } from "ngx-jsonapi-material";
+import { Menu, Section, Button } from "ngx-jsonapi-material";
 
-export const menu_options_model: Array<Option> = [
-    {
-        section: 'Edición',
-        buttons: [
-            new Button('edit')
-                .addButtonAttributes({
-                    label: 'Edit author',
-                    icon: 'edit'
-                })
-            new Button('newAuthor')
-                .addButtonAttributes({
-                    label: 'New author',
-                    icon: 'person_add'
-                })
-        ]
-    },
-    {
-        section: 'Otros',
-        buttons: [
-            new Button('removeRelationship')
-                .addButtonAttributes({
-                    label: 'Remove relationship',
-                    icon: 'delete'
-                })
-        ]
-    }
-]
+export const ITEMS_MENU: Menu = new Menu().addSections([
+    new Section('Edición').addButtons([
+        new Button('goToProductEdit').addAttributes({
+            label: 'Editar producto',
+            icon: 'mode_edit'
+        }),
+        new Button('goToUpdatePrices').addAttributes({
+            label: 'Modificar precios',
+            icon: 'icon-price_edit'
+        })
+    ]),
+    new Section('Otros').addButtons([
+        new Button('goToInventory').addAttributes({
+            label: 'Inventario',
+            icon: 'assignment'
+        }),
+        new Button('restoreProduct').addAttributes({
+            label: 'Activar producto',
+            icon: 'restore_from_trash'
+        })
+    ])
+]);
 ```
 
 ```html
 <jam-menu
-    [options]="menu_options"
+    [menu]="menu_options"
     (selected)="selectedOption($event)"
 ></jam-menu>
 ```
 
 ```typescript
-import { menu_options_model } from './author-button.model';
+import { ITEMS_MENU } from './menu.model';
 .
 .
 .
-public menu_options: Array<Option> = menu_options_model;
+public menu: Menu = ITEMS_MENU;
 .
 .
 .
-public selectedOption(option: string): void {
+public selectedOption(option: {[key: string]: any}): void {
     this[option](); // output: edit, newAuthor or removeRelationship...
 }
 
