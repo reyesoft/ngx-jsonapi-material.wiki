@@ -17,10 +17,24 @@ __Selector:__ jam-menu
 ```typescript
 public id = 'string';
 public attributes: {
-    label: string,
-    icon?: string,
+    label: string
+    icon?: string
     class?: string
+    hidden?: boolean
+    disabled?: boolean
+    svg_icon?: string
+    icon_font?: string
 }
+
+public addAttributes(attributes: MenuButtonAttributes): Button
+public setAttributes(
+        attribute: 'label' | 'icon' | 'class' | 'hidden' | 'disabled' | 'svg_icon' | 'icon_font',
+        value: string | boolean
+    ): Button
+public show(): Button
+public hide(): Button
+public enable(): Button
+public disable(): Button
 ```
 
 
