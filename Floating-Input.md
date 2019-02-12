@@ -20,5 +20,6 @@ __Selector:__ jam-floating
 ```html
 <jam-floating-input
     [entryValue]="example_number"
+    (entryValueChange)="updateNumber()"
 ></jam-floating-input>
 ```
