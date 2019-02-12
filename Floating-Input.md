@@ -9,9 +9,9 @@ __Selector:__ jam-floating
 
 | Name    	                    | Value type            | Required |  Description  |
 |:----------                        |:-----------           |:---------|:--------------|
-| `@Input()` horPosition            |`start \| end`          |`false`   |               |
+| `@Input()` horPosition            |`start \| end`         |`false`   |               |
 | `@Input()` entryValue             |`number`               |`true`    |               |
-| `@Output()`resource               |`Resource`             |`false`   |               |
+| `@Input()`resource                |`Resource`             |`false`   |               |
 | `@Input()` disabled               |`boolean`              |`false`   |               |
 | `@Output()`entryValueChange       |`EventEmitter<number>` |`true`    |               |
 | `@Output()`resourceChange         |`EventEmitter<Resource>`|`false`  |               |
