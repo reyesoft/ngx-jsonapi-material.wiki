@@ -1,14 +1,17 @@
-### JamMenu
+### JamFloatingInput
 ```typescript
-import { JamMenuModule } from 'ngx-jsonapi-material';
+import { JamFloatingInputModule } from 'ngx-jsonapi-material';
 ```
 
-__Selector:__ jam-menu
+__Selector:__ jam-floating
 
 ##### Properties
 
-| Name    	                    | Value type            | Required|  Description |
-|:----------                        |:-----------           |:--------|:-------------|
-| `@Input()` menu                   |`Menu`                 |`true`   |              |
-| `@Input()` source_data            |`Array<Resource>`      |`true`   |              |
-| `@Output()` selected              |`EventEmitter<Object>` |`true`   |              |
+| Name    	                    | Value type            | Required |  Description  |
+|:----------                        |:-----------           |:---------|:--------------|
+| `@Input()` horPosition            |`start | end`          |`false`   |               |
+| `@Input()` entryValue             |`number`               |`true`    |               |
+| `@Output()`resource               |`Resource`             |`false`   |               |
+| `@Input()` disabled               |`boolean`              |`false`   |               |
+| `@Output()`entryValueChange       |`EventEmitter<number>` |`true`    |               |
+| `@Output()`resourceChange         |`EventEmitter<Resource>`|`false`  |               |
