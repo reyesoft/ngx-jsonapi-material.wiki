@@ -15,3 +15,9 @@ __Selector:__ jam-floating
 | `@Input()` disabled               |`boolean`              |`false`   |               |
 | `@Output()`entryValueChange       |`EventEmitter<number>` |`true`    |               |
 | `@Output()`resourceChange         |`EventEmitter<Resource>`|`false`  |               |
+
+#### Simple floating input
+```html
+<jam-floating-input [entryValue]="example_number"
+></jam-floating-input>
+```
