@@ -9,7 +9,7 @@ __Selector:__ jam-floating
 
 | Name    	                    | Value type            | Required |  Description  |
 |:----------                        |:-----------           |:---------|:--------------|
-| `@Input()` horPosition            |`start` | `end`          |`false`   |               |
+| `@Input()` horPosition            |`start \| end`          |`false`   |               |
 | `@Input()` entryValue             |`number`               |`true`    |               |
 | `@Output()`resource               |`Resource`             |`false`   |               |
 | `@Input()` disabled               |`boolean`              |`false`   |               |
