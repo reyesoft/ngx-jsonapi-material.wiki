@@ -18,6 +18,7 @@ __Selector:__ jam-floating
 
 #### Simple floating input
 ```html
-<jam-floating-input [entryValue]="example_number"
+<jam-floating-input
+    [entryValue]="example_number"
 ></jam-floating-input>
 ```
