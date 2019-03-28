@@ -12,7 +12,7 @@ __Selector:__ jam-floating
 | `@Input()` horPosition            |`start \| end`         |`false`   |               |
 | `@Input()` entryValue             |`number`               |`true`    |               |
 | `@Input()`resource                |`Resource`             |`false`   |               |
-| `@Input()` disabled               |`boolean`              |`false`   |               |
+| `@Input()` lock                   |`boolean`              |`false`   |               |
 | `@Output()`entryValueChange       |`EventEmitter<number>` |`true`    |               |
 | `@Output()`resourceChange         |`EventEmitter<Resource>`|`false`  |               |
 
