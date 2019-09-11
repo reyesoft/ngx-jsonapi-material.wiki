@@ -21,7 +21,9 @@ __Selector:__ jam-refresh
 ```
 
 ```typescript
-import { JamRefreshService } from 'ngx-jsonapi-material';
+import { JamRefreshService, Destroyer } from 'ngx-jsonapi-material';
+
+public destroyer = new Destroyer();
 
 public constructor(public jamRefreshService: JamRefreshService) {}
 
