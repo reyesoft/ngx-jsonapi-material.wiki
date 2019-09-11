@@ -21,6 +21,10 @@ __Selector:__ jam-refresh
 ```
 
 ```typescript
+import { JamRefreshService } from 'ngx-jsonapi-material';
+
+public constructor(public jamRefreshService: JamRefreshService) {}
+
 public ngOnInit() {
     this.jamRefreshService.refreshSubject
         .pipe(this.destroyer.pipe()) // IMPORTANT: remember to unsubscribe in OnDestroy lifecycle hook
