@@ -8,8 +8,8 @@ __Selector:__ jam-refresh
 
 | Name    	                    | Value type                | Required|  Description |
 |:----------                        |:-----------               |:--------|:-------------|
-| `@Input()` serviceToRefresh       |`string`                   |`true`   |              |
-| `@Input()` collectionToRefresh    |`string`                   |`true`   |              |
+| `@Input()` serviceToRefresh       |`Service`                  |`true`   |              |
+| `@Input()` collectionToRefresh    |`Collection`               |`true`   |              |
 
 #### Should be added in both HTML and TS files
 
