@@ -6,18 +6,18 @@ __Selector:__ jam-select
 
 ##### Properties
 
-| Name    	                    | Value type         | Required|  Description |
-|:----------                        |:-----------        |:--------|:-------------|
-| `@Input()` multiple               |`boolean`           |`false`    |              |
-| `@Input()` parentId    	    |`string`            |`false`    |              |
-| `@Input()` toRelate   	    |`Resource \| null` |`true`     |              |
-| `@Input()` placeholder            |`string`            |`false`    |              |
-| `@Input()` displayAttribute       |`string`            |`true`     |              |
-| `@Input()` collection             |`DocumentCollection`|`true`     |              |
-| `@Input()` removeRelationships    |`boolean`           |`false`    |              |
-| `@Input()` disabled               |`boolean`           |`false`    |              |
-| `@Input()` limit                  |`number`            |`false`    |              |
-| `@Output()` toRelateChange        |`EventEmitter<Resource \| null>`|`false`|              |
+| Name    	                    | Value type                     | Required  |  Description |
+|:----------                        |:-----------                    |:--------  |:-------------|
+| `@Input()` multiple               |`boolean`                       |`false`    |              |
+| `@Input()` parentId    	    |`string`                        |`false`    |              |
+| `@Input()` toRelate   	    |`Resource \| null`              |`true`     |              |
+| `@Input()` placeholder            |`string`                        |`false`    |              |
+| `@Input()` displayAttribute       |`string`                        |`true`     |              |
+| `@Input()` collection             |`DocumentCollection`            |`true`     |              |
+| `@Input()` removeRelationships    |`boolean`                       |`false`    |              |
+| `@Input()` disabled               |`boolean`                       |`false`    |              |
+| `@Input()` limit                  |`number`                        |`false`    |              |
+| `@Output()` toRelateChange        |`EventEmitter<Resource \| null>`|`false`    |              |
 
 
 #### Simple select
