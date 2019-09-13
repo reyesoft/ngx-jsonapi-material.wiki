@@ -10,7 +10,7 @@ __Selector:__ jam-select
 |:----------                        |:-----------        |:--------|:-------------|
 | `@Input()` multiple               |`boolean`           |`false`    |              |
 | `@Input()` parentId    	    |`string`            |`false`    |              |
-| `@Input()` toRelate   	    |`Resource` | `null` |`true`     |              |
+| `@Input()` toRelate   	    |`Resource | null` |`true`     |              |
 | `@Input()` placeholder            |`string`            |`false`    |              |
 | `@Input()` displayAttribute       |`string`            |`true`     |              |
 | `@Input()` collection             |`DocumentCollection`|`true`     |              |
