@@ -1,4 +1,4 @@
-### JamMenu
+### [JamMenu](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/menu)
 ```typescript
 import { JamMenuModule } from 'ngx-jsonapi-material';
 ```
