@@ -1,4 +1,4 @@
-### JamRefresh
+### [JamRefresh](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/refresh)
 ```typescript
 import { JamRefreshModule } from 'ngx-jsonapi-material';
 ```
