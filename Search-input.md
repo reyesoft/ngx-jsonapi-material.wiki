@@ -1,4 +1,4 @@
-### JamSearchInput
+### [JamSearchInput](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/search-input)
 ```typescript
 import { JamSearchInputModule } from 'ngx-jsonapi-material';
 ```
