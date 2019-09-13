@@ -1,4 +1,4 @@
-### JamTopWarning
+### [JamTopWarning](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/top-warning)
 ```typescript
 import { JamTopWarningModule } from 'ngx-jsonapi-material';
 ```
