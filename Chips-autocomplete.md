@@ -1,4 +1,4 @@
-### JamChipsAutocomplete
+### [JamChipsAutocomplete](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/chips-autocomplete)
 ```typescript
 import { JamChipsAutocompleteModule } from 'ngx-jsonapi-material';
 ```
