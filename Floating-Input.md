@@ -1,4 +1,4 @@
-### JamFloatingInput
+### [JamFloatingInput](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/floating-input)
 ```typescript
 import { JamFloatingInputModule } from 'ngx-jsonapi-material';
 ```
