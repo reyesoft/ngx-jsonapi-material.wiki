@@ -1,4 +1,4 @@
-### JamFloatingButton
+### [JamFloatingButton](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/floating-button)
 ```typescript
 import { JamFloatingButtonModule } from 'ngx-jsonapi-material';
 ```
