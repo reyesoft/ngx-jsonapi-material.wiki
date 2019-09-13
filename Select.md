@@ -13,7 +13,7 @@ __Selector:__ jam-select
 | `@Input()` toRelate   	    |`Resource \| null`              |`true`     |              |
 | `@Input()` placeholder            |`string`                        |`false`    |              |
 | `@Input()` displayAttribute       |`string`                        |`true`     |              |
-| `@Input()` collection             |`DocumentCollection`            |`true`     |              |
+| `@Input()` collection             |`DocumentCollection<Resource>`  |`true`     |              |
 | `@Input()` removeRelationships    |`boolean`                       |`false`    |              |
 | `@Input()` disabled               |`boolean`                       |`false`    |              |
 | `@Input()` limit                  |`number`                        |`false`    |              |
