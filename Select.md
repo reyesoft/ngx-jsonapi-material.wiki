@@ -1,4 +1,4 @@
-### JamSelect
+### [JamSelect](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/select)
 ```typescript
 import { JamSelectModule } from 'ngx-jsonapi-material';
 ```
@@ -29,5 +29,3 @@ __Selector:__ jam-select
     [(toRelate)]="productResource.relationships.categories.data"
 ></jam-select>
 ```
-
-[JamSelect code](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/select)
