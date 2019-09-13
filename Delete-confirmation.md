@@ -1,4 +1,4 @@
-### JamDeleteConfirmation
+### [JamDeleteConfirmation](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/delete-confirmation)
 ```typescript
 import { JamDeleteConfirmationModule } from 'ngx-jsonapi-material';
 ```
