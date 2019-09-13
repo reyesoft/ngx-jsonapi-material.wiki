@@ -1,4 +1,4 @@
-### JamTabs
+### [JamTabs](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/tabs)
 ```typescript
 import { JamTabsModule } from 'ngx-jsonapi-material';
 ```
