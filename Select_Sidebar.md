@@ -1,0 +1,1 @@
+[jamSelect](https://github.com/reyesoft/ngx-jsonapi-material/wiki/Select#jamselect)
