@@ -1,4 +1,4 @@
-### JamSubmit
+### [JamSubmit](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/submit)
 ```typescript
 import { JamSubmitModule } from 'ngx-jsonapi-material';
 ```
