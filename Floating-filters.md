@@ -1,4 +1,4 @@
-### JamFloatingFilters
+### [JamFloatingFilters](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/floating-filters)
 ```typescript
 import { JamFloatingFiltersModule } from 'ngx-jsonapi-material';
 ```
