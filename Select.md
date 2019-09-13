@@ -17,7 +17,7 @@ __Selector:__ jam-select
 | `@Input()` removeRelationships    |`boolean`           |`false`    |              |
 | `@Input()` disabled               |`boolean`           |`false`    |              |
 | `@Input()` limit                  |`number`            |`false`    |              |
-| `@Output()` toRelateChange        |`EventEmitter<Resource>`|`false`|              |
+| `@Output()` toRelateChange        |`EventEmitter<Resource \| null>`|`false`|              |
 
 
 #### Simple select
