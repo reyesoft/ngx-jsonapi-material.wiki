@@ -1,50 +1,54 @@
-### [JamFloatingFilters](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/floating-filters)
+### [JamSelectionBar](#)
 ```typescript
-import { JamFloatingFiltersModule } from 'ngx-jsonapi-material';
+import { JamSelectionBarModule } from 'ngx-jsonapi-material';
 ```
-__Selector:__ jam-floating-filters
+#### SelectionBarConfig
+Configuration for opening a modal selection bar with the SelectionBar service.
 
 ##### Properties
 
-| Name    	                    | Description|
-|:----------                    |:------------|
-| `@Input()` hasAdvancedFilters | It indicates if you use advanced filters that must be hidden to show them later by means of the button more filters. 	         |
-| `class` jam-filter-header 	| Indicates the header section for filters or other options that will always be visible                                 	 |
-| `class` jam-filter-content 	| Indicates the content section for filters or other options that may or may not be visible   	 |
+| Name      | Value type           | Required   | Description |
+|:----------|:-----------          |:--------   |:------------|
+| selection |`SelectionModel<any>` |`true`      |             |
+| label     |`string`              |`false`     |             |
 
-The `jam-filter-header` and `jam-filter-content` classes that have the `ng-container` tags are mandatory, but you don't need to define them in your css. These are so that the `jamFloatingFilter` component can correctly locate the header and the content of the filters.
+__Selector:__ jam-selection-bar-container
 
-__JamFloatingFilters__ makes special use of this advantage if `[hasAdvancedFilters]="false"`
-
-#### Simple floating filters
-
+This component will render the content of the selection bar.
 ```html
-<jam-floating-filter [hasAdvancedFilters]="false">
-    <ng-container class="jam-filter-header">
-        your code...
-    </ng-container>
-</jam-floating-filter>
+<jam-selection-bar-container></jam-selection-bar-container>
 ```
 
-#### Complete floating filters
+#### Simple selection bar
+This component makes use of the form of selection of angular material, so for it make sure to have in the code of the parent component, that is to say from where it will be called the selection bar, the code that of selection of material.
 
+##### Parent component
 ```html
-<jam-floating-filter>
-    <ng-container class="jam-filter-header">
-        your code...
-    </ng-container>
-    <ng-container class="jam-filter-content">
-        your code...
-    </ng-container>
-</jam-floating-filter>
-```
-
-### JamAvoidDisabledStyle
-
-This directive allows disabling a `matExpansionPanel` to continue using the contents of the `matExpansionPanelHeader` in a normal way. This is essential for example so that a `matExpansionPanel` remains completely closed, and buttons can be used in the `matExpansionPanelHeader` without these appearing disabled.
-
-```html
-<mat-expansion-panel-header jamAvoidDisabledStyle>
-    your code...
-</mat-expansion-panel-header>
+<table>
+    <thead>
+        <tr>
+           <th>
+               <mat-checkbox
+                   name="master"
+                   (change)="callCheckboxEvents($event)"
+                   [checked]="selection.hasValue() && isAllSelected()"
+                   [indeterminate]="selection.hasValue() && !isAllSelected()"
+                ></mat-checkbox>
+           </th>
+           <th>...</th>
+           <th>...</th>
+        </tr>
+    <thead>
+    <tr *ngFor="let book of books.data">
+        <td>
+            <mat-checkbox
+                (dblclick)="$event.stopPropagation()"
+                (change)="callCheckboxEvents($event, book)"
+                [checked]="selection.isSelected(book)"
+            ></mat-checkbox>
+        </td>
+        <td>...</td>
+        <td>...</td>
+    </tr>
+<table>
 ```
