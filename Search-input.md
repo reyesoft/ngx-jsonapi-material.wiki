@@ -23,7 +23,7 @@ __Selector:__ jam-search-input
 </table>
 ```
 
-### FilterPipe
+### [FilterPipe](https://github.com/reyesoft/ngx-jsonapi-material/blob/master/projects/ngx-jsonapi-material/src/lib/search-input/search-text.pipe.ts)
 ```typescript
 import { FilterPipe } from 'ngx-jsonapi-material';
 .
