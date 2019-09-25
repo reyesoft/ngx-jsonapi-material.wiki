@@ -1,4 +1,4 @@
-### [JamInfoButton](#)
+### [JamInfoButton](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/info-button)
 ```typescript
 import { JamInfoButtonModule } from 'ngx-jsonapi-material';
 ```
