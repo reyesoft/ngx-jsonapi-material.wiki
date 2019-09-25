@@ -3,7 +3,7 @@
 import { JamInfoButtonModule } from 'ngx-jsonapi-material';
 ```
 
-__Selector:__ jam-info-button
+__Selector:__ [jam-info-button](https://github.com/reyesoft/ngx-jsonapi-material/blob/master/projects/ngx-jsonapi-material/src/lib/info-button/info-button.component.ts)
 
 ##### Properties
 
