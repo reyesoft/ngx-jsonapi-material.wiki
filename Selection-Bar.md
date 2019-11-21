@@ -1,4 +1,4 @@
-### [JamSelectionBar](#)
+### [JamSelectionBar](https://github.com/reyesoft/ngx-jsonapi-material/tree/master/projects/ngx-jsonapi-material/src/lib/selection-bar)
 ```typescript
 import { JamSelectionBarModule } from 'ngx-jsonapi-material';
 ```
